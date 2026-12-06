@@ -1,0 +1,9 @@
+{
+  "projectId": "73412221",
+  "functions": {
+    "gemini-chat": {
+      "hasChanged": false,
+      "hash": "d9cdba781702931bb9e5b82cfde38a134916a05a198e7b0466a21db2ae685e93"
+    }
+  }
+}

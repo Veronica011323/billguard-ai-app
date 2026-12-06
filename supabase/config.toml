@@ -1,0 +1,4 @@
+project_id = "billguard-ai"
+
+[functions.gemini-chat]
+verify_jwt = true
